@@ -3,7 +3,7 @@
 //  - Simulador iOS / Web ....... http://127.0.0.1:8000
 //  - Celular físico (Expo Go) .. http://IP_DO_SEU_COMPUTADOR:8000  (ex.: http://192.168.0.15:8000)
 //    (celular e computador na mesma rede Wi-Fi; a API deve rodar com --host 0.0.0.0)
-export const API_URL = "http://192.168.0.15:8000";
+export const API_URL = "http://10.24.9.230:8000";
 
 export const GREEN = "#00843D";
 export const DARK_GREEN = "#006B32";
