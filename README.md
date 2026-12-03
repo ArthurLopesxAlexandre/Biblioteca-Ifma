@@ -41,3 +41,4 @@ No Windows, libere a porta 8000 no firewall se o celular não conseguir conectar
 | PATCH | `/livros/{id}` | Atualiza campos parciais (empréstimo/devolução) |
 | DELETE | `/livros/{id}` | Exclui |
 | GET | `/categorias` | Lista categorias |
+"# Biblioteca-Ifma" 
